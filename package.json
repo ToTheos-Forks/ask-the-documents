@@ -18,8 +18,15 @@
     "wasp": "file:.wasp/out/sdk/wasp"
   },
   "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@types/jest": "^30.0.0",
     "@types/react": "^18.0.37",
+    "identity-obj-proxy": "^3.0.0",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1",
+    "jsdom": "^29.1.1",
     "prisma": "5.19.1",
+    "ts-jest": "^29.4.10",
     "typescript": "5.8.2",
     "vite": "^7.0.6"
   }
